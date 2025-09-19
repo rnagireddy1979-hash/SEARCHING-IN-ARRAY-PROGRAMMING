@@ -1,0 +1,20 @@
+# BINARY SEARCH
+def binary_Search(arr,target):
+    lb = 0
+    ub = len(arr) - 1
+    while lb <= ub:
+        mid = lb + (ub - lb) // 2
+        if arr[mid] == target:
+            return mid
+        elif arr[mid] < x:
+            lb= mid + 1
+        else:
+            ub = mid - 1
+    return -1
+arr = [10, 20, 30, 40, 40]
+target=int(input("enter your target value:"))
+result= binary_Search(arr,target)
+if(result!=-1):
+    print("Element is found at index:", result)
+else:
+    print("Element not found")
